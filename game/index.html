@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Double Take — Spot the Difference</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='35' cy='50' r='26' fill='%23ffd94d'/%3E%3Ccircle cx='68' cy='50' r='26' fill='%23ff6b9d' fill-opacity='0.75'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="app">
+  <header id="hud">
+    <div id="brand">
+      <h1>Double Take</h1>
+      <p id="tagline">Spot the difference</p>
+    </div>
+    <div id="levels" role="tablist" aria-label="Levels">
+      <button class="chip" data-level="0">☀️ Sunny Park</button>
+      <button class="chip" data-level="1">⛵ Seaside</button>
+      <button class="chip" data-level="2">🎡 Night Fair</button>
+    </div>
+    <div id="stats">
+      <div class="stat" id="stat-left">
+        <span class="stat-value" id="left-value">7</span>
+        <span class="stat-label">differences left</span>
+      </div>
+      <div class="stat">
+        <span class="stat-value" id="time-value">3:00</span>
+        <span class="stat-label">time</span>
+      </div>
+      <div class="stat">
+        <span class="stat-value" id="score-value">0</span>
+        <span class="stat-label">score <span id="combo-value"></span></span>
+      </div>
+    </div>
+  </header>
+
+  <div id="progress-wrap" aria-hidden="true">
+    <div id="progress-bar"></div>
+    <div id="progress-dots"></div>
+  </div>
+
+  <section id="panels">
+    <figure class="panel">
+      <canvas id="panel-a" width="560" height="420"></canvas>
+      <figcaption>Original</figcaption>
+    </figure>
+    <figure class="panel">
+      <canvas id="panel-b" width="560" height="420"></canvas>
+      <figcaption>Spot the changes</figcaption>
+    </figure>
+    <div id="overlay" hidden>
+      <div id="overlay-card">
+        <div id="overlay-stars"></div>
+        <h2 id="overlay-title"></h2>
+        <p id="overlay-text"></p>
+        <div id="overlay-buttons">
+          <button id="btn-again">Play again</button>
+          <button id="btn-next">Next level →</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer id="controls">
+    <button id="btn-hint">💡 Hint (<span id="hint-count">3</span>)</button>
+    <button id="btn-pause">⏸ Pause</button>
+    <button id="btn-restart">↻ Restart</button>
+    <button id="btn-sound">🔊 Sound</button>
+    <p id="help">Click a difference in either picture · Arrow keys + Enter work too · H hint · R restart · P pause</p>
+  </footer>
+</main>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
