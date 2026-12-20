@@ -1,5 +1,7 @@
 # Double Take — Spot the Difference
 
+▶ **Play online:** https://lordsutan.github.io/double-take-spot-the-difference/
+
 A complete, original spot-the-difference game that runs fully offline in the desktop browser. Every scene is drawn procedurally with Canvas code — no image assets, no fonts, no network requests.
 
 ![Sunny Park gameplay](screenshots/1-cover.jpg)
